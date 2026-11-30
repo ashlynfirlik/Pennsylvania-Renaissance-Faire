@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en-US">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="keywords" content="Renaissance Faire, Festival, Family Friendly, Activity, Manheim, Southern PA">
+    <meta name="description"
+        content="Compare and purchase regular admission or sunset admission tickets and purchase workshop spots at the Pennsylvania Renaissance Faire.">
+    <meta name="author" content="Ashlyn Firlik">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tickets | Pennsylvania Renaissance Faire</title>
+    <link rel="canonical" href="https://ashlynfirlik.github.io/Pennsylvania-Renaissance-Faire/tickets.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Metamorphous&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="home-header">
+        <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+        <h1 class="site-name">Pennsylvania Renaissance Faire</h1>
+        <nav class="main-nav" aria-label="Main Site Navigation">
+            <ul class="main-nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="artisans.html">Artisans</a></li>
+                <li><a href="#" aria-current="page">Tickets</a></li>
+                <li><a href="directions.html">Directions</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+            </ul>
+        </nav>
+        <div class="darkmode-control">
+            <input type="checkbox" id="theme-toggle">
+            <label for="theme-toggle">Toggle Dark Mode</label>
+        </div>
+    </header>
+    <main id="main-content">
+        <h2>Faire Tickets</h2>
+        <section>
+            <h3>Regular Admission</h3>
+            <p class="description">All Pennsylvania Renaissance Faire tickets are date-specific and must be purchased in advance, tickets will not be sold at the gate. The gates open at 11:00am and close at 8:00pm on Saturdays and Sundays from August 15th through October 25th. Merchant booths close at 7:00pm. Children ages 4 and under do not need a ticket. The Faire is rain or shine, and all tickets are non-refundable.</p>
+        </section>
+        <section>
+            <h3>Sunset Ticket Admission</h3>
+            <p class="description">Sunset admission tickets are released online each Faire day at 3:00pm. Sunset admission opens at 4:00pm, and guests are free to enjoy evening performances, merchants, and more until the Faire closes at 8:00pm (merchant booths close at 7:00pm). Sunset tickets are valid only on the date of purchase and are not sold in advance.</p>
+        </section>
+        <section id="ticket-form" class="ticket-purchase-section">
+            <h2>Purchase Tickets</h2>
+            <p class="disclaimer">Disclaimer: Ticket prices and availability reflect the current season and are subject to change.</p>
+            <form action="#" method="POST" class="ticket-form">
+                <fieldset>
+                    <legend>Select Ticket Type</legend>
+                    <div class="form-group-radio">
+                        <input type="radio" id="type-regular" name="ticket_type" value="regular" checked>
+                        <label for="type-regular"><strong>Regular Day Pass</strong> (Access from 11:00 AM - 8:00 PM)</label>
+                    </div>
+                    <div class="form-group-radio">
+                        <input type="radio" id="type-sunset" name="ticket_type" value="sunset">
+                        <label for="type-sunset"><strong>Sunset Pass</strong> (Discounted access after 4:00 PM)</label>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>Select Quantities</legend>
+                    <div class="form-group">
+                        <label for="ticket-adult">Adult Admission:</label>
+                        <input type="number" id="ticket-adult" name="ticket_adult" min="0" max="10" value="0">
+                    </div>
+                    <div class="form-group">
+                        <label for="ticket-child">Child Admission (Ages 5-11):</label>
+                        <input type="number" id="ticket-child" name="ticket_child" min="0" max="10" value="0">
+                    </div>
+                    <div class="form-group">
+                        <label for="ticket-date">Choose Date:</label>
+                        <input type="date" id="ticket-date" name="ticket_date" required>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>Contact Information</legend>
+                    <div class="form-group">
+                        <label for="customer-name">Full Name:</label>
+                        <input type="text" id="customer-name" name="customer_name" required placeholder="First and Last Name">
+                    </div>
+                    <div class="form-group">
+                        <label for="customer-email">Email Address:</label>
+                        <input type="email" id="customer-email" name="customer_email" required placeholder="yourname@example.com">
+                    </div>
+                </fieldset>
+                <div class="form-actions">
+                    <button type="submit" class="btn-submit">Complete Ticket Checkout</button>
+                </div>
+            </form>
+        </section>
+        <h2>Book a Workshop</h2>
+        <section>
+            <h3>About our Workshops</h3>
+            <p class="description">Learn traditional crafts from The Shire's master artisans. Each Faire day, guests can attend glassblowing, archery, and pottery workshops individually or in small groups. Workshops are held in 1.5 hour time slots at 12:00pm, 2:00pm, 4:00pm, and 6:00pm. All tools and materials are provided, and you will take home your finished piece as a keepsake.</p>
+            <p class="description">Because each workshop is taught in small groups for the best experience, it is highly recommended to purchase your workshop tickets in advance. All workshop participants must also hold a valid Faire ticket.</p>
+        </section>
+        <section id="workshop-form" class="workshop-registration-section">
+            <h2>Purchase Workshop Tickets</h2>
+            <p class="disclaimer">Disclaimer: Ticket prices and availability reflect the current season and are subject to change.</p>
+
+            <form action="#" method="POST" class="workshop-form">
+                <fieldset>
+                    <legend>Select Workshop</legend>
+                    <div class="form-group-radio">
+                        <input type="radio" id="workshop-option-1" name="workshop_choice" value="workshop_1" checked>
+                        <label for="workshop-option-1">Guided Glassblowing</label>
+                    </div>
+                    <div class="form-group-radio">
+                        <input type="radio" id="workshop-option-2" name="workshop_choice" value="workshop_2">
+                        <label for="workshop-option-2">Archery for Beginners</label>
+                    </div>
+                    <div class="form-group-radio">
+                        <input type="radio" id="workshop-option-3" name="workshop_choice" value="workshop_3">
+                        <label for="workshop-option-3">Pottery Circle</label>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>Select Time Slot</legend>
+                    <div class="form-group">
+                        <label for="workshop-date">Choose Date:</label>
+                        <input type="date" id="workshop-date" name="workshop_date" required>
+                    </div>
+                    <div class="form-group-radio">
+                        <input type="radio" id="time-slot-1" name="workshop_time" value="time_1" checked>
+                        <label for="time-slot-1">12:00pm</label>
+                    </div>
+                    <div class="form-group-radio">
+                        <input type="radio" id="time-slot-2" name="workshop_time" value="time_2">
+                        <label for="time-slot-2">2:00pm</label>
+                    </div>
+                    <div class="form-group-radio">
+                        <input type="radio" id="time-slot-3" name="workshop_time" value="time_3">
+                        <label for="time-slot-3">4:00pm</label>
+                    </div>
+                    <div class="form-group-radio">
+                        <input type="radio" id="time-slot-4" name="workshop_time" value="time_4">
+                        <label for="time-slot-4">6:00pm</label>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>Select Quantities</legend>
+                    <div class="form-group">
+                        <label for="workshop-tickets">Workshop Ticket:</label>
+                        <input type="number" id="workshop-tickets" name="workshop_quantity" min="0" max="10" value="0">
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>Contact Information</legend>
+                    <div class="form-group">
+                        <label for="ws-customer-name">Full Name:</label>
+                        <input type="text" id="ws-customer-name" name="ws-customer_name" required placeholder="First and Last Name">
+                    </div>
+                    <div class="form-group">
+                        <label for="ws-customer-email">Email Address:</label>
+                        <input type="email" id="ws-customer-email" name="ws-customer_email" required placeholder="yourname@example.com">
+                    </div>
+                </fieldset>
+                <div class="form-actions">
+                    <button type="submit" class="btn-submit">Complete Workshop Checkout</button>
+                </div>
+            </form>
+        </section>
+    </main>
+    <footer class="center-text">
+        <p>&copy; Ashlyn Firlik - Created for educational purposes only as a GIT414 capstone.</p>
+        <p>Not affiliated with the Mount Hope Estate &amp; Winery. Event schedules, artisan details, and map references are adapted from the <a href="https://parenfaire.com" target="_blank" rel="noopener noreferrer">Official Pennsylvania Renaissance Faire Website</a>.</p>
+    </footer>
+</body>
+
+</html>
