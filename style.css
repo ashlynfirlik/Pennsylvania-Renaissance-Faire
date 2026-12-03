@@ -121,7 +121,7 @@
         }
 
         .merchant-grid {
-            grid-template-columns: repeat(4, 1fr);;
+            grid-template-columns: repeat(4, 1fr);
         }
     }
 }
@@ -216,12 +216,6 @@
         background-color: var(--clr-card);
         border: var(--table-border);
         width: 100%;
-    }
-
-    .schedule-table th {
-        color: var(--clr-primary);
-        font-weight: bold;
-        padding: var(--space-md);
     }
 
     .schedule-table th {
