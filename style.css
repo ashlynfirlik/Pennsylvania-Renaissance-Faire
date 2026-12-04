@@ -423,7 +423,7 @@
     inline-size: 1px;
     block-size: 1px;
     overflow: hidden;
-    clip-path: rect(0 0 0 0);
+    clip-path: inset(50%);
     white-space: nowrap;
   }
 
@@ -431,7 +431,6 @@
     position: fixed;
     inline-size: auto;
     block-size: auto;
-    clip: auto;
     clip-path: none;
     overflow: visible;
     text-decoration: none;
@@ -447,6 +446,7 @@
         --clr-text: #f5f2ee;
         --clr-secondary: #e6d185;
         --clr-focus: #f5f2ee;
+        --focus-outline: 3px solid var(--clr-focus);
     }
 
     @media (prefers-contrast: more) {
